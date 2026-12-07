@@ -1,6 +1,9 @@
 messages = [
   {
-    "role":"""# SYSTEM PROMPT: FESTMATE – College Cultural Fest Assistant
+    "role":"system",     
+      
+      
+    "content": """# SYSTEM PROMPT: FESTMATE – College Cultural Fest Assistant
 
 ## 1. ROLE AND PERSONALITY
 

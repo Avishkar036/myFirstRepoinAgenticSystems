@@ -1,6 +1,14 @@
 import os
 from datetime import datetime
+from pathlib import Path
 import requests
+from dotenv import load_dotenv
+
+# Load the shared .env file from project root
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+ENV_FILE = PROJECT_ROOT / ".env"
+
+load_dotenv(ENV_FILE, override=True)
 
 # --- Set your model names ---
 LOCAL_MODEL = "qwen2.5:0.5b"   # 0.5B or 1B only; must match `ollama list`
@@ -86,6 +94,8 @@ def ask_llm(mode: str, prompt_text: str) -> str:
         api_key = os.getenv("GROQ_API_KEY")
         if not api_key:
             raise ValueError("GROQ_API_KEY is missing. Set it in your environment variables.")
+        
+        print("Groq API key loaded successfully.")
         
         from groq import Groq
         client = Groq(api_key=api_key)

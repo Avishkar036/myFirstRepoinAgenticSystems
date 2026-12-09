@@ -50,7 +50,7 @@ user_query_1="I want to return my shoes and get my money back" # user query
 query_1=model.encode(user_query_1,convert_to_numpy=True).tolist() #conv user query to embedding list  use same model as document ingest
 
 results_1=collection.query( # executes query
-  query_embeddings=query_1, # just saying that query  = user_query
+  [query_1], # just saying that query  = user_query
   n_results=3 # return top 3 results
   )
 

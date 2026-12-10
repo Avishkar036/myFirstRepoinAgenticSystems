@@ -56,7 +56,7 @@ def create_chunks_from_corpus(corpus,chunk_size=500,overlap=75):
       
   return all_chunks
 
-chunks = create_chunks_from_corpus(sample_corpus,chunk_size=500,overlap=5) # finally performing the chunking operation 
+chunks = create_chunks_from_corpus(sample_corpus,chunk_size=500,overlap=75) # finally performing the chunking operation 
 
 client=chromadb.PersistentClient(path="./chroma_store") # accesess or creates a chromadb database
 

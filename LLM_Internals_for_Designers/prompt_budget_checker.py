@@ -39,7 +39,7 @@ def windowed_history(history: list, max_messages: int) -> tuple[list, list]:
       if len(history)>max_messages:
         dropped=history[:-max_messages] #stores the content of message that will discarded
         history=history[-max_messages:] #discards content from history that is greater than limit used negetive indexing to access from last element
-      return history,dropped
+      return history,dropped  #Pyhton Automatically creates a tuple hwen return values are sperated by commas 
         
 
 
